@@ -1,4 +1,4 @@
-##YaVoy: aplicación
+# YaVoy: aplicación
 
 Repositorio de la aplicación del equipo para DATAMAD 2026. Los datos y los análisis están en el repositorio `datamad-2026-datos`.
 
