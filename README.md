@@ -1,8 +1,6 @@
-# DATAMAD 2026: aplicación
+YaVoy: aplicación
 
 Repositorio de la aplicación del equipo para DATAMAD 2026. Los datos y los análisis están en el repositorio `datamad-2026-datos`.
-
-## La app: YaVoy
 
 YaVoy te dice **entre cuántos minutos llega de verdad** tu bus, metro o tren, en vez de un único número que muchas veces falla. Las ventanas salen de lo que hemos medido entre el 24/09 y el 22/11/2026.
 
