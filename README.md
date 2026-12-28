@@ -2,7 +2,7 @@
 
 Un equipo de 8 personas grabó durante dos meses lo que anuncia el transporte público de Madrid y lo que pasa de verdad, con datos abiertos de Madrid, para DATAMAD 2026. La app te dice entre cuántos minutos llega de verdad tu bus, metro o tren, en vez de un único número que muchas veces falla.
 
-https://github.com/user-attachments/assets/8cb4b4ba-8b8f-4d4b-97e4-656ebb631ed1
+https://github.com/user-attachments/assets/6c3e51a1-4bca-4165-bfae-fa2eba2a5f4e
 
 ## Qué medimos
 
@@ -12,7 +12,7 @@ Definimos acierto como que el autobús llegue como mucho 2 minutos antes o despu
 
 ## Qué hace la app
 
-En vez de un número suelto, muestra una ventana de minutos calculada a partir de lo que hemos medido entre el 24/09 y el 22/11/2026. En la línea 691 la ventana de YaVoy acertó en el 81,9 % de 101.888 avisos, con datos que no se usaron para calcular la ventana (el objetivo era el 80 %).
+En vez de un número suelto, la app muestra una ventana de minutos calculada a partir de lo que hemos medido entre el 24/09 y el 22/11/2026. En la línea 691 la ventana de YaVoy acertó en el 81,9 % de 101.888 avisos, con datos que no se usaron para calcular la ventana, y el objetivo era llegar al 80 %.
 
 | Pantalla | Para qué sirve |
 |---|---|
