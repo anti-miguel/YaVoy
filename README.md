@@ -1,29 +1,28 @@
-# YaVoy: aplicación
+# YaVoy
 
-Repositorio de la aplicación del equipo para DATAMAD 2026. Los datos y los análisis están en el repositorio `datamad-2026-datos`.
+Un equipo de 8 personas grabó durante dos meses lo que anuncia el transporte público de Madrid y lo que pasa de verdad, con datos abiertos de Madrid, para DATAMAD 2026. La app te dice entre cuántos minutos llega de verdad tu bus, metro o tren, en vez de un único número que muchas veces falla.
 
-YaVoy te dice **entre cuántos minutos llega de verdad** tu bus, metro o tren, en vez de un único número que muchas veces falla. Las ventanas salen de lo que hemos medido entre el 24/09 y el 22/11/2026.
+https://github.com/user-attachments/assets/8cb4b4ba-8b8f-4d4b-97e4-656ebb631ed1
 
-Está en la carpeta [`web/`](web/). Para verla en tu ordenador:
+## Qué medimos
 
-```bash
-cd web
-npm install
-npm run dev
-```
+Registramos 8,4 millones de anuncios y 2,1 millones de llegadas reales hasta el 4 de noviembre. Los datos y los análisis están en el repositorio [YaVoy-datos](https://github.com/anti-miguel/YaVoy-datos).
 
-Abre la dirección que salga (normalmente http://localhost:5173) y entra con la **cuenta de demostración**: `demo@yavoy.app` / `yavoy2026` (también hay un botón que la rellena).
+Definimos acierto como que el autobús llegue como mucho 2 minutos antes o después de lo anunciado. Con esa medida, la app de la EMT acierta 55 de cada 100 veces cuando anuncia de 15 a 25 minutos, y 82 de cada 100 cuando anuncia de 3 a 6.
+
+## Qué hace la app
+
+En vez de un número suelto, muestra una ventana de minutos calculada a partir de lo que hemos medido entre el 24/09 y el 22/11/2026. En la línea 691 la ventana de YaVoy acertó en el 81,9 % de 101.888 avisos, con datos que no se usaron para calcular la ventana (el objetivo era el 80 %).
 
 | Pantalla | Para qué sirve |
 |---|---|
 | **Paradas** | Tus paradas favoritas y, en cada una, cuándo llega cada línea |
-| **Rutas** | Tus trayectos de siempre: a qué hora salir y en qué vagón ponerte |
+| **Rutas** | Tus trayectos de siempre: a qué hora salir de casa |
 | **Avisos** | Lo que cuentan otros viajeros (simulación) |
 | **Info** | De dónde salen los datos y sus límites |
 
-Todo el detalle (pantalla a pantalla, de dónde sale cada dato y qué es simulación) está en [`web/README.md`](web/README.md).
+El detalle de cada pantalla y qué es simulación está en [`web/README.md`](web/README.md).
 
-## Cómo trabajamos
+## Resultado
 
-- La rama `main` siempre funciona.
-- Cada tarea va en su propia rama y entra en `main` con una pull request revisada por otra persona.
+Pasamos la preselección, pero no estuvimos entre los 12 proyectos finalistas.
